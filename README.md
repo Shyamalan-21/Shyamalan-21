@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./shyamalanl,l,lm.png" width="100%">
-</p>
-
 # Hi, I'm Shyamalan V 👋
 
 ### Software Developer • AI • Full Stack • AR/VR
@@ -22,21 +18,22 @@ I enjoy working across different layers of technology  from **backend architectu
 
 ## Technical Profile
 
-                           SHYAMALAN
-                               │
-        ┌──────────────────────┼──────────────────────┐
-        │                      │                      │
-     SOFTWARE                  AI                  XR / 3D
-        │                      │                      │
-   ┌────┼────┐            ┌────┼────┐            ┌────┼────┐
-   │    │    │            │    │    │            │    │    │
- Java React APIs        LLMs Agents APIs       Unity Unreal Blender
-   │    │    │            │    │    │            │    │    │
-   └────┴────┘            └────┴────┘            └────┴────┘
-        │                      │                      │
-        └──────────────────────┼──────────────────────┘
-                               │
-                         BUILD SYSTEMS
+
+                         SHYAMALAN
+                             |
+              +--------------+--------------+
+              |              |              |
+           SOFTWARE          AI           XR / 3D
+              |              |              |
+        +-----+-----+    +---+---+      +---+---+
+        |     |     |    |   |   |      |   |   |
+       JAVA  REACT  API  LLM AGENT API  UNITY UNREAL
+        |     |     |    |   |   |      |   |   |
+        +-----+-----+    +---+---+      +---+---+
+              |              |              |
+              +--------------+--------------+
+                             |
+                       BUILD SYSTEMS
 
 
                          
@@ -99,5 +96,6 @@ Study → Dry Run → Break → Understand → Improve.
 🔗 LinkedIn: linkedin.com/in/shyamalanv
 
 <p align="center">
-  <img src="./profile.png" width="100%">
+  <img src="./shyamalanl,l,lm.png" width="100%">
 </p>
+
