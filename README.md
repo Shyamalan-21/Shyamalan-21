@@ -27,7 +27,7 @@ I enjoy working across different layers of technology  from **backend architectu
               |              |              |
         +-----+-----+    +---+---+      +---+---+
         |     |     |    |   |   |      |   |   |
-       JAVA  REACT  API  LLM AGENT API  UNITY UNREAL
+       JAVA  REACT  API LLM AGENT API  UNITY UNREAL
         |     |     |    |   |   |      |   |   |
         +-----+-----+    +---+---+      +---+---+
               |              |              |
@@ -50,8 +50,8 @@ I enjoy working across different layers of technology  from **backend architectu
         BEST PAPER        BEST PAPER      DOMAIN PRIZE
              │                │                │
              ▼                ▼                ▼
-          Research         Research       24-Hour Hackathon
-          & XR             & iLab         Smart Campus
+          Research         Research     24-Hour Hackathon
+           & XR             & iLab        Smart Campus
 
           
 
