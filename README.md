@@ -95,7 +95,5 @@ Study → Dry Run → Break → Understand → Improve.
 
 🔗 LinkedIn: linkedin.com/in/shyamalanv
 
-<p align="center">
-  <img src="./shyamalanl,l,lm.png" width="100%">
-</p>
+
 
